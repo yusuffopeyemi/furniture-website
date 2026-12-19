@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections — Nestery</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <header>
+        <main class="brand">
+              <a href="index1.html" aria-label="Nestery home"><img src="logo.jpeg" alt="Nestery"></a>
+        <ul>
+            <li> <a href="index3.html"> BRAND PROMISE</a></li>
+            <li> <a href="index2.html">FEATURED PRODUCTS</a></li>
+            <li>COLLECTIONS</li>
+        </ul>
+        </main>
+        <main class="bag">
+        <ul>
+            <li>SEARCH</li>
+            <li> <a href="index6.html">ABOUT</a></li>
+        
+        </ul>
+         <button id="order" onclick="order()">ORDER NOW</button>
+        </main>
+ <img id="men" src="menu.png" alt="Open menu" onclick="bal()">
+        <img id="dele" src="delete.png" alt="Close menu" onclick="cso()">
+
+    </header>
+    <div  class="menu-div"  id="menu">
+        <ul>
+            <li><a href="index3.html">BRAND PROMISE</a></li>
+            <li><a href="index2.html">FEATURED PRODUCTS</a></li>
+            <li><a href="index4.html">COLLECTIONS</a></li>
+            <li><a href="index9.html">SHOP</a></li>
+            <li><a href="index6.html">ABOUT</a></li>
+        </ul>
+    </div>
+     <div  id="container" class="contact-container">
+        <!-- LEFT FORM -->
+        <div class="form-box">
+            <h2>Contact Us</h2>
+
+           <form id="contactForm">
+    <input type="text" id="name" placeholder="Your name" aria-label="Your name" autocomplete="name" required>
+    <input type="tel" id="phone" placeholder="Your phone number" aria-label="Your phone number" autocomplete="tel" required>
+
+    <select id="service" aria-label="Choose a room" required>
+        <option value="">Choose a room</option>
+        <option value="Living room">Get your living room set up</option>
+        <option value="Kitchen">Get your kitchen set up</option>
+        <option value="Bedroom">Get your bedroom set up</option>
+         <option value="terrace">Get your terrace set up</option>
+    </select>
+
+    <button   id="submitBtn" type="submit">Submit</button>
+
+<span id="orderMessage" class="muted" style="margin-left:12px"></span>
+           </form>
+        </div>
+
+        <!-- RIGHT DETAILS -->
+        <div class="details-box">
+            <h1>Get in Touch With Us <span>Get in Touch With Us Today</span> </h1>
+
+            <h3>Ready to set up your apartment? Whether you need a parts of the furnitures
+            buy a set of living room chairs,  bedroom set up or kitchen set up, our team is here to help.</h3>
+
+            <div class="info">
+                <h3><span class="material-icons">call</span> +420 376 5488</h3>
+                <h3><span class="material-icons">location_on</span> New York</h3>
+                <h3><span class="material-icons">email</span> company@gmail.com</h3>
+            </div>
+        </div>
+<img src="cancel.png"  id="cancel" onclick="cancel()" alt="">
+    </div>
+
+
+
+    <!-- section 6 -->
+
+ <section id="client" class="section-6">
+<p>Clients</p>
+<h2>Spaces made for slow mornings, shared meals, and everything in between. Bring a little more ease to the everyday.</h2>
+<div>
+<main class="modern">
+    <img src="Modern Living Room Sets Gray Velvet Upholstered Chair & Loveseat & Sofa 3 Pieces｜Homary  UK.jpeg" alt="">
+    <img src="Luxury rooms chairs_Now available in factory reset if you want buy_Then call whatsup_03094941068.jpeg" alt="">
+</main>
+<main class="Best">
+    <img src="The Best Armchairs For All Styles & Budgets.jpeg" alt="">
+
+</main>
+</div>
+ </section>
+ <!-- section 7 -->
+  <section id="fan" class="section-7">
+  <main class="far">
+  <p>FAQ</p>
+  <h3>Helpful details, so you can choose pieces with confidence.</h3>
+  <img src="POLK & BARK Lounge Chair, Distressed Green Velvet.jpeg" alt="">
+  </main>
+<main>
+    <button class="item" type="button" aria-expanded="false"><p>What materials do you use?</p><span class="arrow" aria-hidden="true">⌄</span></button>
+    <div class="hidden">We prioritize durable, tactile materials and provide care guidance with each piece.</div>
+    <button class="item" type="button" aria-expanded="false"><p>Can I get help choosing furniture?</p><span class="arrow" aria-hidden="true">⌄</span></button>
+    <div class="hidden">Use the Order Now form to tell our studio team about your room and what you need.</div>
+    <button class="item" type="button" aria-expanded="false"><p>How do I care for my furniture?</p><span class="arrow" aria-hidden="true">⌄</span></button>
+    <div class="hidden">Contact us and we’ll share the right recommendations for your piece.</div>
+</main>
+  </section>
+
+
+   <!-- footer -->
+   <footer class="foot">
+<h1>Nestery</h1>
+<div class="new">
+<main class="sub"> 
+    <h3>Subscribe to our newsletter</h3>
+    <p>Get a thoughtful note when new pieces and stories arrive.</p>
+    <form id="newsletterForm">
+        <input id="newsletterEmail" type="email" placeholder="Your email address" aria-label="Your email address" autocomplete="email" required>
+        <button type="submit">Subscribe</button>
+        <span id="newsletterMessage" role="status"></span>
+    </form>
+</main>
+<main class="cher">
+    <div>
+        <p>Product</p>
+        <p>Chairs</p>
+        <p>Tables</p>
+        <p>Lighting</p>
+        <p>Beds</p>
+    </div>
+    <div>
+        <p>Category</p>
+        <p>About</p>
+        <p>Privacy policy</p>
+        <p>Terms of use</p>
+    </div>
+    <div>
+        <p>Resources</p>
+        <P>Materials</P>
+        <P>Newsletter</P>
+    </div>
+    <div>
+        <p>Social</p>
+        <p>Instagram</p>
+        <p>X (twitter)</p>
+    </div>
+</main>
+</div>
+    <hr>
+    <div class="copy">
+        <p>&copy; Nestery. Made for everyday living.</p>
+    </div>
+
+   </footer>
+   <script src="app.js"></script>
+
+</body>
+</html>

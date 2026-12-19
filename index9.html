@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furniture Website</S></title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+      <header>
+        <main class="brand">
+               <a href="index1.html" aria-label="Nestery home"><img src="logo.jpeg" alt="Nestery"></a>
+        <ul>
+            <li> <a href="index3.html"> BRAND PROMISE</a></li>
+            <li> <a href="index2.html">FEATURED PRODUCTS</a></li>
+            <li> <a href="index4.html"> COLLECTIONS</a></li>
+        </ul>
+        </main>
+        <main class="bag">
+        <ul>
+            <li><a href="#bed">SHOP</a></li>
+            <li> <a href="index6.html">ABOUT</a></li>
+        
+        </ul>
+         <button id="order" onclick="order()">ORDER NOW</button>
+        </main>
+  <img id="men" src="menu.png" alt="Open menu" onclick="bal()">
+        <img id="dele" src="delete.png" alt="Close menu" onclick="cso()">
+
+    </header>
+     <div  class="menu-div"  id="menu">
+        <ul>
+            <li><a href="index3.html">BRAND PROMISE</a></li>
+            <li><a href="index2.html">FEATURED PRODUCTS</a></li>
+            <li><a href="index4.html">COLLECTIONS</a></li>
+            <li><a href="index9.html">SHOP</a></li>
+            <li><a href="index5.html">ABOUT</a></li>
+        </ul>
+    </div>
+<main id="shop" class="shop-page">
+    <section class="shop-hero">
+        <div class="shop-hero-copy">
+            <p class="shop-eyebrow">THE NESTERY SHOP</p>
+            <h1>Find your<br>feel-good piece.</h1>
+            <link rel="stylesheet" href="style3.css">
+            <p>Easy-to-live-with furniture, considered details, and comfort that feels like it belongs.</p>
+            <a class="shop-hero-link" href="#catalog">EXPLORE THE COLLECTION <span aria-hidden="true">↓</span></a>
+        </div>
+        <img src="The Best Armchairs For All Styles & Budgets.jpeg" alt="Relaxed lounge chair in a warm, sunlit living room">
+        <div class="shop-hero-note"><span>01 / 04</span><strong>Made for the<br>everyday.</strong></div>
+    </section>
+
+    <section id="catalog" class="shop-catalog" aria-labelledby="catalogTitle">
+        <div class="catalog-heading">
+            <div>
+                <p class="shop-eyebrow">A considered collection</p>
+                <h2 id="catalogTitle">Shop the pieces</h2>
+            </div>
+            <p>Take your time. Find the piece that feels like home.</p>
+        </div>
+
+        <div class="catalog-toolbar">
+            <div class="shop-filters" role="group" aria-label="Filter products by room">
+                <button class="shop-filter is-active" type="button" data-category="all" aria-pressed="true">All pieces</button>
+                <button class="shop-filter" type="button" data-category="living" aria-pressed="false">Living</button>
+                <button class="shop-filter" type="button" data-category="dining" aria-pressed="false">Dining</button>
+                <button class="shop-filter" type="button" data-category="bedroom" aria-pressed="false">Bedroom</button>
+                <button class="shop-filter" type="button" data-category="outdoor" aria-pressed="false">Outdoor</button>
+            </div>
+            <div class="catalog-tools">
+                <label class="shop-search">
+                    <span class="visually-hidden">Search furniture</span>
+                    <span aria-hidden="true">⌕</span>
+                    <input id="shopSearch" type="search" placeholder="Search pieces">
+                </label>
+                <label class="shop-sort">
+                    <span class="visually-hidden">Sort products</span>
+                    <select id="shopSort">
+                        <option value="featured">Featured</option>
+                        <option value="price-low">Price: low to high</option>
+                        <option value="price-high">Price: high to low</option>
+                        <option value="name">Name: A to Z</option>
+                    </select>
+                </label>
+            </div>
+        </div>
+
+        <p id="shopResultCount" class="shop-result-count" aria-live="polite"></p>
+        <p id="shopStatus" class="visually-hidden" role="status" aria-live="polite"></p>
+
+        <div class="shop-grid" id="shopGrid">
+            <article class="shop-card" data-category="living" data-name="Cloudhaven Lounge Chair" data-price="999.59" data-order="1">
+                <div class="shop-card-image">
+                    <img src="Modern Living Room Sets Gray Velvet Upholstered Chair & Loveseat & Sofa 3 Pieces｜Homary  UK.jpeg" alt="Soft neutral lounge seating for the living room" loading="lazy">
+                    <span class="shop-badge">Bestseller</span>
+                    <button class="shop-heart" type="button" aria-label="Save Cloudhaven Lounge Chair" aria-pressed="false">♡</button>
+                    <button class="shop-add" type="button" data-add-to-cart>Add to bag <span aria-hidden="true">+</span></button>
+                </div>
+                <div class="shop-card-info"><div><p>Living room</p><h3>Cloudhaven Lounge Chair</h3></div><strong>$999.59</strong></div>
+                <p class="shop-card-note">Soft comfort, easy to settle into.</p>
+            </article>
+
+            <article class="shop-card" data-category="dining" data-name="Patchwork Dining Chair" data-price="389.00" data-order="2">
+                <div class="shop-card-image">
+                    <img src="Dining Chairs with Patchwork _ Colorful Chairs for Dining Room.jpeg" alt="Colorful patchwork dining chairs" loading="lazy">
+                    <button class="shop-heart" type="button" aria-label="Save Patchwork Dining Chair" aria-pressed="false">♡</button>
+                    <button class="shop-add" type="button" data-add-to-cart>Add to bag <span aria-hidden="true">+</span></button>
+                </div>
+                <div class="shop-card-info"><div><p>Dining</p><h3>Patchwork Dining Chair</h3></div><strong>$389.00</strong></div>
+                <p class="shop-card-note">A little color around the table.</p>
+            </article>
+
+            <article class="shop-card" data-category="living" data-name="Solstice Accent Chair" data-price="749.00" data-order="3">
+                <div class="shop-card-image">
+                    <img src="Mid-Century Sunlit Chair.jpeg" alt="Golden upholstered mid-century accent chair" loading="lazy">
+                    <span class="shop-badge shop-badge-soft">New season</span>
+                    <button class="shop-heart" type="button" aria-label="Save Solstice Accent Chair" aria-pressed="false">♡</button>
+                    <button class="shop-add" type="button" data-add-to-cart>Add to bag <span aria-hidden="true">+</span></button>
+                </div>
+                <div class="shop-card-info"><div><p>Living room</p><h3>Solstice Accent Chair</h3></div><strong>$749.00</strong></div>
+                <p class="shop-card-note">A warm, sunlit seat with character.</p>
+            </article>
+
+            <article class="shop-card" data-category="dining" data-name="Sunday Coffee Table Set" data-price="629.00" data-order="4">
+                <div class="shop-card-image">
+                    <img src="Flower Style Chairs With Coffee Table_ Shop Chairs & Coffee Table Sets.jpeg" alt="Coffee table and coordinated lounge chairs" loading="lazy">
+                    <button class="shop-heart" type="button" aria-label="Save Sunday Coffee Table Set" aria-pressed="false">♡</button>
+                    <button class="shop-add" type="button" data-add-to-cart>Add to bag <span aria-hidden="true">+</span></button>
+                </div>
+                <div class="shop-card-info"><div><p>Living room</p><h3>Sunday Coffee Table Set</h3></div><strong>$629.00</strong></div>
+                <p class="shop-card-note">A comfortable place to gather.</p>
+            </article>
+
+            <article class="shop-card" data-category="bedroom" data-name="Harbor Bedroom Edit" data-price="1239.59" data-order="5">
+                <div class="shop-card-image">
+                    <img src="24 Bold Blue Bedroom Ideas for Dramatic Impact.jpeg" alt="Calm blue bedroom furniture inspiration" loading="lazy">
+                    <button class="shop-heart" type="button" aria-label="Save Harbor Bedroom Edit" aria-pressed="false">♡</button>
+                    <button class="shop-add" type="button" data-add-to-cart>Add to bag <span aria-hidden="true">+</span></button>
+                </div>
+                <div class="shop-card-info"><div><p>Bedroom</p><h3>Harbor Bedroom Edit</h3></div><strong>$1,239.59</strong></div>
+                <p class="shop-card-note">A calmer start and end to your day.</p>
+            </article>
+
+            <article class="shop-card" data-category="outdoor" data-name="Open Air Terrace Set" data-price="1739.59" data-order="6">
+                <div class="shop-card-image">
+                    <img src="27 Best Terrace Design Ideas for Stylish and Functional Outdoor Spaces.jpeg" alt="Stylish terrace furniture and outdoor seating" loading="lazy">
+                    <span class="shop-badge">Outdoor living</span>
+                    <button class="shop-heart" type="button" aria-label="Save Open Air Terrace Set" aria-pressed="false">♡</button>
+                    <button class="shop-add" type="button" data-add-to-cart>Add to bag <span aria-hidden="true">+</span></button>
+                </div>
+                <div class="shop-card-info"><div><p>Outdoor</p><h3>Open Air Terrace Set</h3></div><strong>$1,739.59</strong></div>
+                <p class="shop-card-note">Make a little more room outdoors.</p>
+            </article>
+
+            <article class="shop-card" data-category="living" data-name="Haven Velvet Armchair" data-price="879.00" data-order="7">
+                <div class="shop-card-image">
+                    <img src="POLK & BARK Lounge Chair, Distressed Green Velvet.jpeg" alt="Deep green velvet lounge armchair" loading="lazy">
+                    <button class="shop-heart" type="button" aria-label="Save Haven Velvet Armchair" aria-pressed="false">♡</button>
+                    <button class="shop-add" type="button" data-add-to-cart>Add to bag <span aria-hidden="true">+</span></button>
+                </div>
+                <div class="shop-card-info"><div><p>Living room</p><h3>Haven Velvet Armchair</h3></div><strong>$879.00</strong></div>
+                <p class="shop-card-note">A touch of texture for slow evenings.</p>
+            </article>
+
+            <article class="shop-card" data-category="outdoor" data-name="Garden Afternoon Set" data-price="1499.00" data-order="8">
+                <div class="shop-card-image">
+                    <img src="2 outdoor patio terrace seating ideas.jpeg" alt="Relaxed seating in a green outdoor patio" loading="lazy">
+                    <button class="shop-heart" type="button" aria-label="Save Garden Afternoon Set" aria-pressed="false">♡</button>
+                    <button class="shop-add" type="button" data-add-to-cart>Add to bag <span aria-hidden="true">+</span></button>
+                </div>
+                <div class="shop-card-info"><div><p>Outdoor</p><h3>Garden Afternoon Set</h3></div><strong>$1,499.00</strong></div>
+                <p class="shop-card-note">A relaxed corner for open-air living.</p>
+            </article>
+        </div>
+
+        <div id="shopEmpty" class="shop-empty" hidden>
+            <h3>No pieces found</h3>
+            <p>Try another search or clear the room filter.</p>
+            <button id="clearShopFilters" type="button">View all pieces</button>
+        </div>
+    </section>
+</main>
+
+<div class="cart-backdrop" id="cartBackdrop" hidden></div>
+
+<aside class="cart-drawer" id="cartDrawer" aria-labelledby="cartTitle" aria-hidden="true">
+    <div class="cart-header">
+        <div>
+            <p class="shop-eyebrow">YOUR EDIT</p>
+            <h2 id="cartTitle">Shopping bag <span id="cartTitleCount">(0)</span></h2>
+        </div>
+        <button id="cartClose" class="cart-close" type="button" aria-label="Close shopping bag">×</button>
+    </div>
+
+    <div class="cart-lines" id="cartLines"></div>
+
+    <div class="cart-empty" id="cartEmpty">
+        <span aria-hidden="true">♡</span>
+        <h3>Your bag is taking a breather.</h3>
+        <p>Save a piece you love and it’ll be waiting here.</p>
+        <button id="cartContinue" type="button">KEEP EXPLORING</button>
+    </div>
+
+    <div class="cart-summary" id="cartSummary" hidden>
+        <p><span>Estimated subtotal</span><strong id="cartSubtotal">$0.00</strong></p>
+        <small>Delivery and final details can be confirmed with our team.</small>
+        <a href="index1.html?contact=1#featured">ASK ABOUT YOUR SELECTION <span aria-hidden="true">→</span></a>
+    </div>
+</aside>
+ <!-- footer -->
+   <footer class="foot">
+<h1>Nestery</h1>
+<div class="new">
+<main class="sub"> 
+    <h3>Subscribe to our newsletter</h3>
+    <p>Get a thoughtful note when new pieces and stories arrive.</p>
+    <form id="newsletterForm">
+        <input id="newsletterEmail" type="email" placeholder="Your email address" aria-label="Your email address" autocomplete="email" required>
+        <button type="submit">Subscribe</button>
+        <span id="newsletterMessage" role="status"></span>
+    </form>
+</main>
+<main class="cher">
+    <div>
+        <p>Product</p>
+        <p>Chairs</p>
+        <p>Tables</p>
+        <p>Lighting</p>
+        <p>Beds</p>
+    </div>
+    <div>
+        <p>Explore</p>
+        <p><a href="index3.html">Our promise</a></p>
+        <p><a href="index7.html">Our story</a></p>
+        <p><a href="#fan">FAQs</a></p>
+    </div>
+    <div>
+        <p>Visit</p>
+        <p><a href="index2.html">Featured products</a></p>
+        <p><a href="index4.html">Collections</a></p>
+        <p><a href="index6.html">About Nestery</a></p>
+    </div>
+    <div>
+        <p>Social</p>
+        <p>Instagram</p>
+        <p>X (twitter)</p>
+    </div>
+</main>
+</div>
+    <hr>
+    <div class="copy">
+        <p>&copy; Nestery. Made for everyday living.</p>
+    </div>
+
+   </footer>
+   <script src="app3.js"></script>
+
+</body>
+</html>
+
+
